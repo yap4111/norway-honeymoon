@@ -67,7 +67,7 @@
 - **摺疊紅線**：`<details>` 摺疊區內**不得放 note/warn/gold/硬限制/營業日警示**（只能收清單型內容）；JS 已做 beforeprint 全展開與錨點命中自動展開。
 - **JS 架構**：單一 rAF scroll handler 輸出 activeId，nav/daybar/目錄 sheet 三處共用；別再加 IntersectionObserver 或第二個 scroll listener。
 - **逐日 seg 放當地代表縮圖** `<img class="segimg" src="images/X.jpg">`；**專題 seg（電量/住宿/健行/該先訂/地圖/停車充電）不放圖**。
-- **圖檔在 `images/`**：`nor-*`、`west-*`、`master-*` 是本趟挪威圖；`ch-/gr-/it-/tr-/no-` 是別專案模板，**別用**。用圖前確認檔名存在，且**別把 Lofoten 的圖放到 Tromsø 的天**（曾誤用 `west-hamnoy.jpg` 在 Tromsø Day2）。
+- **圖檔在 `images/`**：`nor-*`、`west-*`、`master-*` 是本趟挪威圖；別專案模板圖（`ch-/gr-/it-/tr-/no-`）已於 2026/12 刪除，勿再加回。用圖前確認檔名存在，且**別把 Lofoten 的圖放到 Tromsø 的天**（曾誤用 `west-hamnoy.jpg` 在 Tromsø Day2）。
 - **Tromsø 5 日與 Lofoten 6 日「呈現方式要對齊」**，統一模板順序：
   `sec-head → note 硬限制 → 住宿價格表(偏上) → 光線時間表(4 欄:日期/日出/日落/傍晚藍調(最美)) → 逐日(seg+day，連續、中途不插主題卡) → 🔋電量 → 🏡住宿訂房明細 → 🥾健行 → 🍽餐食&海鵰(Lofoten) → 🐟慢遊表 → 📏距離表 → 📋該先訂 → 📍地圖速查 → 🅿停車/充電/購票 → ❄冬季自駕 → ⚠全段提醒`。
 
